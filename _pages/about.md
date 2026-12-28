@@ -45,11 +45,11 @@ Hi! I am Juyeong (Juey) Jeong, a PhD Fellow at the Center for Corporate Governan
 ## Work in progress
 
 - *Breaching Implicit Insurance: The Cost of Non-Family CEO Succession for Workers* (with Aleksandra Gregorič)
-- *Information Frictions between Firms and Employees: Effects of a Financial Accounting Mandate on Employees' Wages* (with Martin Zafiryadis)
+<!-- - *Information Frictions between Firms and Employees: Effects of a Financial Accounting Mandate on Employees' Wages* (with Martin Zafiryadis) -->
 
-## Short CV
+<!-- ## Short CV
 
-[Download full CV (PDF)](/assets/pdf/Juyeong_Jeong_CV.pdf)
+[Download full CV (PDF)](/assets/pdf/Juyeong_Jeong_CV.pdf) -->
 
 ### Education
 
