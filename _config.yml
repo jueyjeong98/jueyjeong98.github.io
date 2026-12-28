@@ -2,13 +2,13 @@
 # Site settings
 # -----------------------------------------------------------------------------
 
-title: blank # the website title (if blank, full name will be used instead)
+title: Juyeong Jeong # the website title (if blank, full name will be used instead)
 first_name: Juyeong
 middle_name:
 last_name: Jeong
 contact_note:
 description: >
-  Juyeong (Juey) Jeong is a PhD Fellow at the Center for Corporate Governance, Copenhagen Business School, working on corporate governance, finance and labor, and applied microeconometrics.
+  Juyeong Jeong is a PhD Fellow at the Center for Corporate Governance, Copenhagen Business School, working on corporate governance, finance and labor, and applied microeconometrics.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
