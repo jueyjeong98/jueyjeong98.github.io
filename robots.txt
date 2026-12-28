@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://juyeongjeong.github.io/al-folio/sitemap.xml
+Sitemap: https://jueyjeong98.github.io/sitemap.xml
