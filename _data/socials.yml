@@ -1,8 +1,8 @@
 # Icons at the bottom of the homepage, in this order.
 # To turn a line on, remove the "# " at the start and fill in your own details.
-cv_pdf: /assets/pdf/Juyeong_Jeong_CV.pdf
+#cv_pdf: /assets/pdf/Juyeong_Jeong_CV.pdf
 email: jj.ccg@cbs.dk
 # scholar_userid: the code after "user=" in your Google Scholar profile address
 # orcid_id: 0000-0000-0000-0000
 # linkedin_username: your-linkedin-name
-github_username: jueyjeong98
+#github_username: jueyjeong98
