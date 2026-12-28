@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD Fellow, Center for Corporate Governance, Copenhagen Business School
+subtitle: PhD Fellow, Department of Accounting, Copenhagen Business School
 
 profile:
   align: right
@@ -24,7 +24,7 @@ latest_posts:
   enabled: false
 ---
 
-Hi! I am Juyeong (Juey) Jeong, a PhD Fellow at the Center for Corporate Governance, Copenhagen Business School. My research interests are corporate governance, finance and labor, and applied microeconometrics.
+Hi! I am Juyeong (Juey) Jeong, a PhD Fellow at the Center for Corporate Governance, Department of Accounting, Copenhagen Business School. I am also affiliated with the Center for Enterprise Foundations. My research interests are corporate governance, finance and labor, and applied microeconometrics.
 
 ## News
 
