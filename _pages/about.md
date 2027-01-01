@@ -11,6 +11,7 @@ profile:
   more_info: >
     <p>Solbjerg Plads 3</p>
     <p>2000 Frederiksberg, Denmark</p>
+    <p><a href="mailto:jj.ccg@cbs.dk">jj.ccg@cbs.dk</a></p>
 
 selected_papers: false
 social: true
