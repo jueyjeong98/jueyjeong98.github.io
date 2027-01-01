@@ -29,7 +29,17 @@ Hi! I am Juyeong (Juey) Jeong, a PhD Fellow at the Center for Corporate Governan
 ## News
 
 <div style="overflow: hidden">
-{% include news.liquid limit=true %}
+<div class="news">
+<table class="table table-sm table-borderless">
+{% assign news = site.news | reverse %}
+{% for item in news limit: 5 %}
+<tr>
+<th scope="row" style="width: 20%">{{ item.date | date: '%b %Y' }}</th>
+<td>{{ item.content | remove: '<p>' | remove: '</p>' | strip }}</td>
+</tr>
+{% endfor %}
+</table>
+</div>
 </div>
 
 <div style="clear: both"></div>
